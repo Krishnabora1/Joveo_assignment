@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What specific engineering discipline are you hiring for (e.g., software, mechanical, civil)?",
+    "answer": "software"
+  },
+  {
+    "question": "Which city or metropolitan area in Texas should the role be based in?",
+    "answer": "anything"
+  },
+  {
+    "question": "Is the position remote, onsite, or hybrid?",
+    "answer": "hybrid"
+  }
+]

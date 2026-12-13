@@ -1,0 +1,170 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Bangalore Data Analyst market shows robust hiring activity with 36 relevant postings in the last 30 days (median age 8 days) and a competitive yet accessible talent pool. Salary data is sparse (only 3 disclosed postings), but the median compensation sits at INR 1.45M annually. The most sought‑after skills are SQL and Data Automation, each appearing in three postings, while Power BI and Business Intelligence also feature prominently. Employer diversity is moderate, with six top employers accounting for ten postings.",
+  "insights": [
+    {
+      "category": "demand",
+      "finding": "36 relevant Data Analyst postings in Bangalore within the last 30 days, with 15 posted in the last 7 days; median posting age 8 days.",
+      "confidence": "High",
+      "supporting_postings": 36
+    },
+    {
+      "category": "compensation",
+      "finding": "Only 3 postings disclosed salary; median INR 1.45M annual, range INR 1.1M–1.6M.",
+      "confidence": "Low",
+      "supporting_postings": 3
+    },
+    {
+      "category": "skills",
+      "finding": "SQL and Data Automation each appear in 3 postings (8.3% share), making them the most frequently listed skills; Power BI appears in 2 postings.",
+      "confidence": "Low",
+      "supporting_postings": 3
+    },
+    {
+      "category": "competition",
+      "finding": "Top 6 employers (Eurofins GSC IT DC, Smiths Detection, Target, Euromonitor, India’s first online school, Ascendion) account for 10 postings total.",
+      "confidence": "Medium",
+      "supporting_postings": 10
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 1.1M – 1.6M annual (median INR 1.45M)",
+    "top_skills_to_lead": [
+      "SQL",
+      "Data Automation",
+      "Power BI"
+    ],
+    "posting_strategy_note": "With strong demand (36 postings/30 days) and a median age of 8 days, a proactive sourcing approach targeting candidates with 2‑5 years experience and proficiency in SQL/Power BI is recommended. Consider contract‑to‑hire options as contract and lead roles are present in the market."
+  },
+  "hiring_outlook": {
+    "rating": "Favourable",
+    "reason": "Strong posting activity with 36 relevant roles in the last 30 days and median age of 8 days indicates healthy demand."
+  },
+  "run_notes": {
+    "clarifying_qa": [],
+    "postings_fetched": 41,
+    "postings_deduped": 37,
+    "postings_analysed": 36,
+    "search_retries": 0,
+    "data_sources": [
+      "adzuna"
+    ],
+    "assumptions": [
+      "Salary data is based solely on the 3 postings that disclosed compensation.",
+      "The posting sample reflects current hiring intent and may include contract, lead, and senior‑level roles.",
+      "Confidence thresholds: High >= 15 postings with consistent evidence; Medium = 5-14 postings (or mixed); Low < 5 postings (directional only)."
+    ],
+    "limitations": [
+      "Only 3 salary disclosures limit compensation benchmarking.",
+      "Some unrelated roles (e.g., invoice reconciliation) appear in the batch and may inflate total counts.",
+      "Skill counts are derived from posting metadata and may not capture full competency or certification levels."
+    ]
+  },
+  "stats": {
+    "total_fetched": 41,
+    "total_deduped": 37,
+    "relevant_count": 36,
+    "recency_summary": "Median posting age 8 days; 15 posted in last 7 days, 36 in last 30 days",
+    "recent_7d_count": 15,
+    "recent_30d_count": 36,
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "posting_count": 2
+      },
+      {
+        "company": "Smiths Detection",
+        "posting_count": 2
+      },
+      {
+        "company": "Target",
+        "posting_count": 2
+      },
+      {
+        "company": "Euromonitor",
+        "posting_count": 2
+      },
+      {
+        "company": "India’s first online school",
+        "posting_count": 1
+      },
+      {
+        "company": "ascendion",
+        "posting_count": 1
+      }
+    ],
+    "salary_disclosed_count": 3,
+    "salary_disclosure_rate_pct": 8.3,
+    "salary_currency": "INR",
+    "salary_period": "annual",
+    "salary_median": 1450000.0,
+    "salary_p25": 1275000.0,
+    "salary_p75": 1525000.0,
+    "salary_min": 1100000.0,
+    "salary_max": 1600000.0,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "posting_count": 3,
+        "share_pct": 8.3
+      },
+      {
+        "skill": "Data Automation",
+        "posting_count": 3,
+        "share_pct": 8.3
+      },
+      {
+        "skill": "Power BI",
+        "posting_count": 2,
+        "share_pct": 5.6
+      },
+      {
+        "skill": "Business Intelligence",
+        "posting_count": 2,
+        "share_pct": 5.6
+      },
+      {
+        "skill": "Analytics",
+        "posting_count": 2,
+        "share_pct": 5.6
+      },
+      {
+        "skill": "Data Analytics",
+        "posting_count": 2,
+        "share_pct": 5.6
+      },
+      {
+        "skill": "Finance",
+        "posting_count": 2,
+        "share_pct": 5.6
+      },
+      {
+        "skill": "LIMS",
+        "posting_count": 1,
+        "share_pct": 2.8
+      },
+      {
+        "skill": "ERP",
+        "posting_count": 1,
+        "share_pct": 2.8
+      },
+      {
+        "skill": "Power Query",
+        "posting_count": 1,
+        "share_pct": 2.8
+      },
+      {
+        "skill": "DAX",
+        "posting_count": 1,
+        "share_pct": 2.8
+      },
+      {
+        "skill": "Data Cleaning",
+        "posting_count": 1,
+        "share_pct": 2.8
+      }
+    ]
+  }
+}
